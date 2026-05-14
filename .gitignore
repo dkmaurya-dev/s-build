@@ -1,0 +1,12 @@
+.env
+syllabuild-backend/api/routes/__pycache__/
+syllabuild-backend/db/__pycache__/
+syllabuild-backend/db/schemas/__pycache__/
+syllabuild-backend/services/__pycache__/
+syllabuild-backend/controllers/__pycache__/
+syllabuild-backend/core/__pycache__/
+syllabuild-backend/db_config/__pycache__/
+syllabuild-backend/routers/__pycache__/
+syllabuild-backend/dependencies/__pycache__/
+syllabuild-backend/uploads/*
+syllabuild-backend/controller/__pycache__/

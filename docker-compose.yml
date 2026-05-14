@@ -1,0 +1,116 @@
+services:
+  # Database Service
+  db:
+    image: mysql:8.0
+    container_name: syllabuild_db
+    restart: always
+    environment:
+      MYSQL_DATABASE: ${DB_NAME:-syllabuild_standalone}
+      MYSQL_USER: ${DB_USER:-user}
+      MYSQL_PASSWORD: ${DB_PASSWORD:-password}
+      MYSQL_ROOT_PASSWORD: ${DB_ROOT_PASSWORD:-rootpassword}
+    ports:
+      - "3307:3306"
+    volumes:
+      - db_data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD-SHELL", "mysqladmin ping -h localhost -u syllabuild -p\"SyllAbu!ld!2026\" || exit 1"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+      start_period: 30s
+
+  # Redis Service
+  redis:
+    image: redis:alpine
+    container_name: syllabuild_redis
+    restart: always
+    ports:
+      - "6370:6379"
+
+  # phpMyAdmin Service
+  phpmyadmin:
+    image: phpmyadmin:latest
+    container_name: syllabuild_phpmyadmin
+    restart: always
+    ports:
+      - "8080:80"
+    environment:
+      - PMA_HOST=db
+      #- PMA_USER=root
+      #- PMA_PASSWORD=${DB_ROOT_PASSWORD:-rootpassword}
+    depends_on:
+      - db
+
+  # Backend Service
+  backend:
+    build:
+      context: ./syllabuild-backend
+    container_name: syllabuild_backend
+    restart: always
+    depends_on:
+      db:
+        condition: service_healthy
+      redis:
+        condition: service_started
+    ports:
+      - "8001:8001"
+    environment:
+      - DB_HOST=db
+      - DB_NAME=${DB_NAME:-syllabuild_standalone}
+      - DB_USER=${DB_USER:-user}
+      - DB_PASSWORD=${DB_PASSWORD:-password}
+      - SQLALCHEMY_DATABASE_URI=mysql+pymysql://${DB_USER}:${DB_PASSWORD:-rootpassword}@db:3306/${DB_NAME:-syllabuild_standalone}
+      - REDIS_URL=redis://redis:6379/0
+      - FRONT_APP_URL=${FRONT_APP_URL:-http://localhost:8002}
+      - SESSION_SECRET_KEY=${SESSION_SECRET_KEY:-supersecretkey}
+      - APP_URL=${APP_URL:-http://localhost:8001}
+      # Add other AWS/S3 variables here as needed
+      - AWS_ACCESS_KEY_ID=${AWS_ACCESS_KEY_ID}
+      - AWS_SECRET_ACCESS_KEY=${AWS_SECRET_ACCESS_KEY}
+      - S3_BUCKET_NAME=${S3_BUCKET_NAME}
+      - OPENAI_API_KEY=${OPENAI_API_KEY}
+    volumes:
+      - ./keys:/app/keys
+
+  # Celery Worker Service
+  worker:
+    build:
+      context: ./syllabuild-backend
+    container_name: syllabuild_worker
+    restart: always
+    depends_on:
+      - db
+      - redis
+      - backend
+    environment:
+      - DB_HOST=db
+      - DB_NAME=${DB_NAME:-syllabuild_standalone}
+      - DB_USER=${DB_USER:-user}
+      - DB_PASSWORD=${DB_PASSWORD:-password}
+      - REDIS_URL=redis://redis:6379/0
+      - APP_URL=${APP_URL:-http://localhost:8001}
+      # Propagate Keys
+      - AWS_ACCESS_KEY_ID=${AWS_ACCESS_KEY_ID}
+      - AWS_SECRET_ACCESS_KEY=${AWS_SECRET_ACCESS_KEY}
+      - S3_BUCKET_NAME=${S3_BUCKET_NAME}
+      - OPENAI_API_KEY=${OPENAI_API_KEY}
+    volumes:
+      - ./keys:/app/keys
+    command: celery -A syllabuild_celery_worker.celery_app worker --loglevel=info
+
+  # Frontend Service
+  frontend:
+    build:
+      context: ./syllabuild-frontend
+      args:
+        - NEXT_PUBLIC_BASE_API_URL=${NEXT_PUBLIC_BASE_API_URL:-http://localhost:8001/}
+    container_name: syllabuild_frontend
+    restart: always
+    ports:
+      - "8002:8002"
+    depends_on:
+      - backend
+
+volumes:
+  db_data:

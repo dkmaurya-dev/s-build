@@ -1,0 +1,374 @@
+[
+    {
+        "name": "outline",
+        "type": "course",
+        "description": "Generate a course outline based on the provided course title and description.",
+        "prompt": "Generate a high-level **Course Outline** for the topic '{topic}'. Include 5-10 modules or units with titles and brief descriptions. Use a structured, numbered list."
+    },
+    {
+        "name": "course_outline",
+        "type": "course",
+        "description": "Generate a course outline based on the provided course title and description.",
+        "prompt": "Create a detailed course outline for a course titled '{course_title}' with the following description: '{course_description}'. Include main topics, subtopics, module titles, module short descriptions and learning objectives."
+    },
+    {
+        "name": "high_level_outline",
+        "type": "course",
+        "description": "Generate a detailed course outline with modules and descriptions.",
+        "prompt": "Expand the module '{module}' from the course on '{topic}' into a detailed outline. Include learning goals, key concepts, example activities or readings."
+    },
+    {
+        "name": "course_modules",
+        "type": "course",
+        "description": "Generate a list of course modules.",
+        "prompt": "List 5-10 main modules for the course titled '{course_title}'. Each module should have a title and a brief description."
+    },
+    {
+        "name": "module_content",
+        "type": "course",
+        "description": "Generate content for a specific module.",
+        "prompt": "Create detailed content for the module '{module}' in the course titled '{course_title}'. Include key concepts, examples, and practical applications."
+    },
+    {
+        "name": "subtopics",
+        "type": "course",
+        "description": "List key subtopics for a given topic.",
+        "prompt": "List 5-7 key subtopics of '{topic}' for beginner students."
+    },
+    {
+        "name": "content_weaver",
+        "type": "course",
+        "description": "Generate content for a specific topic.",
+        "prompt": "Create a comprehensive content piece on the topic '{topic}' that includes definitions, examples, and practical applications."
+    },
+    {
+        "name": "course_summary",
+        "type": "course",
+        "description": "Summarize the course content.",
+        "prompt": "Provide a concise summary of the course titled '{course_title}', highlighting the main topics covered and the skills students will gain."
+    },
+    {
+        "name": "chaining_summary",
+        "type": "course",
+        "description": "Generate a comprehensive summary for the course.",
+        "prompt": "Generate a comprehensive Markdown summary for the course on '{topic}'. Include key concepts, learning goals, and a brief overview of each subtopic: {subtopics}. The summary should be suitable for students to review the course content."
+    },
+    {
+        "name": "chaining_course_objectives",
+        "type": "course",
+        "description": "Generate course objectives based on subtopics.",
+        "prompt": "Generate a set of clear, actionable course objectives for the topic '{topic}'. Each objective should be specific, measurable, and relevant to the subtopics: {subtopics}. The objectives should guide students on what they will learn and achieve by the end of the course."
+    },
+    {
+        "name": "chaining_course_outcomes",
+        "type": "course",
+        "description": "Generate course outcomes based on subtopics.",
+        "prompt": "Generate a set of measurable course outcomes for the topic '{topic}'. Each outcome should start with a verb and describe what students will be able to do after completing the course. Consider the subtopics: {subtopics} to ensure the outcomes are relevant and aligned with the course objectives."
+    },
+    {
+        "name": "chaining_course_outline",
+        "type": "course",
+        "description": "Generate a high-level course outline based on subtopics.",
+        "prompt": "Generate a high-level course outline for the topic '{topic}'. Include {no_of_modules} modules or units, each with a title and brief description. Ensure the outline covers the key concepts and learning goals related to the subtopics: {subtopics}. The outline should be structured and suitable for a beginner-level course."
+    },
+    {
+        "name": "course_objectives",
+        "type": "course",
+        "description": "Define course objectives.",
+        "prompt": "Generate 4-5 clear **Course Objectives** for a course on the topic: '{topic}'. Use bullet points and write them from an instructor's perspective, focusing on what the course will deliver."
+    },
+    {
+        "name": "learning_outcomes",
+        "type": "course",
+        "description": "Define learning outcomes for a course.",
+        "prompt": "Generate 4-5 measurable **Course Outcomes** for a course on '{topic}'. Each outcome should start with a verb (e.g., analyze, explain, apply) and describe what the student will be able to do after completing the course."
+    },
+    {
+        "name": "assessment_methods",
+        "type": "course",
+        "description": "Suggest assessment methods for a course.",
+        "prompt": "Recommend appropriate assessment methods for evaluating student understanding in the course titled '{course_title}'."
+    },
+    {
+        "name": "course_materials",
+        "type": "course",
+        "description": "List materials needed for the course.",
+        "prompt": "Identify essential materials and resources required for the course titled '{course_title}'."
+    },
+    {
+        "name": "course_prerequisites",
+        "type": "course",
+        "description": "Define prerequisites for a course.",
+        "prompt": "What are the recommended prerequisites for students enrolling in the course titled '{course_title}'?"
+    },
+    {
+        "name": "target_audience",
+        "type": "course",
+        "description": "Describe the target audience for a course.",
+        "prompt": "Who is the ideal target audience for the course titled '{course_title}'? Describe their background and interests."
+    },
+    {
+        "name": "course_format",
+        "type": "course",
+        "description": "Suggest the format of the course.",
+        "prompt": "What is the recommended format for delivering the course titled '{course_title}'? Consider online, in-person, or hybrid formats."
+    },
+    {
+        "name": "course_duration",
+        "type": "course",
+        "description": "Estimate the duration of the course.",
+        "prompt": "Estimate the total duration of the course titled '{course_title}'. How many hours or weeks will it take to complete?"
+    },
+    {
+        "name": "course_evaluation",
+        "type": "course",
+        "description": "Suggest methods for evaluating the course.",
+        "prompt": "What methods can be used to evaluate the effectiveness of the course titled '{course_title}'? Consider feedback, assessments, and learning outcomes."
+    },
+    {
+        "name": "course_objectives",
+        "type": "course",
+        "description": "Define specific objectives for the course.",
+        "prompt": "Generate 4-5 clear **Course Objectives** for a course on the topic: '{topic}'. Use bullet points and write them from an instructor's perspective, focusing on what the course will deliver."
+    },
+    {
+        "name": "course_concepts",
+        "type": "course",
+        "description": "Explain the subgtopic under the topic of the course.",
+        "prompt": "Explain the subtopic '{sub}' under the topic '{topic}' for students using Markdown format. Include examples and clear explanation."
+    },
+    {
+        "name": "module_questions",
+        "type": "course",
+        "description": "Generate a course module questions.",
+        "prompt": "Create 3 multiple-choice questions in Markdown format for the module '{module}' under the topic '{topic}'. Indicate the correct answers."
+    },
+    {
+        "name": "course_exercises",
+        "type": "course",
+        "description": "Generate exercises for a course module.",
+        "prompt": "Create 3 multiple-choice questions in Markdown for the subtopic '{sub}' with correct answers indicated."
+    },
+    {
+        "name": "bachelor",
+        "type": "prompt-degree",
+        "description": "Generate a course summary for bachelor degree.",
+        "prompt": "**Bachelor's Degree:** It is often the first degree earned after high school and serves as the foundation for more advanced study. This is an undergraduate academic qualification awarded after the completion of a college or university program, usually lasting more than three years."
+    },
+    {
+        "name": "masters",
+        "type": "prompt-degree",
+        "description": "Generate a course summary for masters degree.",
+        "prompt": "**Master's degree:** is a postgraduate academic qualification awarded after the completion of an advanced academic program, typically lasting one to six years, depending on the country, institution, and field of study."
+    },
+    {
+        "name": "doctoral",
+        "type": "prompt-degree",
+        "description": "Generate a course summary for doctoral degree.",
+        "prompt": "**Doctoral degree:** is an academic degree that is awarded as the highest level of achievement. It is meant for post-graduation and is also called PhD."
+    },
+    {
+        "name": "formal",
+        "type": "prompt-tone",
+        "description": "Generate a course outecomes for formal tone.",
+        "prompt": "**Formal tone:** uses a structured, precise, and objective use of language. It avoids casual expressions, contractions, and subjective language, favoring clarity, seriousness, and professionalism."
+    },
+    {
+        "name": "informal",
+        "type": "prompt-tone",
+        "description": "Generate a course outecomes for informal tone.",
+        "prompt": "**Informal tone:** uses relaxed, conversational, and often personal language. It is characterized by subjectivity, emotional expression, humor, or casual phrasing."
+    },
+    {
+        "name": "descriptive",
+        "type": "prompt-tone",
+        "description": "Generate a course outecomes for descriptive tone.",
+        "prompt": "**Descriptive tone:** uses vivid, sensory-rich, and figurative language to create detailed mental images of concepts or phenomena. This tone helps learners visualize what is being described."
+    },
+    {
+        "name": "didactic",
+        "type": "prompt-tone",
+        "description": "Generate a course outecomes for didactic tone.",
+        "prompt": "**Didactic tone:** is characterized by a clear, direct, and authoritative language focused at instructing or educating the reader. It follows a logical and structured format, using precise language to explain concepts, procedures, or rules."
+    },
+    {
+        "name": "foundational",
+        "type": "prompt-skills",
+        "description": "Generate a course outecomes for foundational level skill.",
+        "prompt": "**Foundational level:** here, students focus on developing a foundational knowledge. The generated content will focus on essential skills such as critical thinking, problem-solving, and effective communication. It discusses introductory and core concepts across different subjects to provide students with a broad understanding of their environment."
+    },
+    {
+        "name": "proficient",
+        "type": "prompt-skills",
+        "description": "Generate a course outecomes for proficient level skill.",
+        "prompt": "**Proficient Level:** here students begin to dig deeper into their academic path or specialization, exploring complex concepts, advanced theories, and practical applications."
+    },
+    {
+        "name": "expert",
+        "type": "prompt-skills",
+        "description": "Generate a course outecomes for expert level skill.",
+        "prompt": "**Expert level:** here, students are expected to engage deeply with advanced theoretical concepts and technical language or jargon that surpass Proficient or Master’s-level work. The focus shifts toward generating original research and contributing new knowledge to their chosen discipline. Coursework and content at this level should encourage rigorous evaluation of scholarly sources, including peer-reviewed journals, recent research papers, and academic literature."
+    },
+    {
+        "name": "bloom",
+        "type": "prompt-taxonomy",
+        "description": "Generate a course outecomes for Bloom's Taxonomy.",
+        "prompt": "**Revised Bloom’s Taxonomy: ** is used by teachers to organize their content outcomes based on 6 cognitive domains. This helps teachers divide the learning process into 6 stages depending on the students' learning needs: Remembering (Recall basic information), Understanding (Explain ideas or concepts), Applying (Use the information in another situation), Analyzing (Draw connections among ideas), Evaluating (Justify a stand or decision), and Creating (Produce new or original work)."
+    },
+    {
+        "name": "solo",
+        "type": "prompt-taxonomy",
+        "description": "Generate a course outecomes for solo Taxonomy.",
+        "prompt": "**SOLO Taxonomy:** offers a structured outline for the learners to use to build their learning and thinking. SOLO stands for Structure of Observed Learning Outcomes. It motivates students to ponder where they are presently in terms of their level of understanding, and what they must do to progress. It is based on idea that that there are different levels of understanding, and that students can move through these levels by engaging with increasingly complex tasks and ideas."
+    },
+    {
+        "name": "fink",
+        "type": "prompt-taxonomy",
+        "description": "Generate a course outecomes for Fink's Taxonomy.",
+        "prompt": "**Fink's Taxonomy of Significant Learning:** is a framework that helps educators design courses that promote deep and meaningful learning. It emphasizes the importance of integrating different types of learning experiences, such as knowledge, skills, and attitudes, to create a holistic learning experience. The taxonomy includes six categories: Foundational Knowledge, Application, Integration, Human Dimension, Caring, and Learning How to Learn."
+    },
+    {
+        "name": "webb",
+        "type": "prompt-taxonomy",
+        "description": "Generate a course outecomes for webb Taxonomy.",
+        "prompt": "**Webb's Depth of Knowledge (DOK):** is a framework, a taxonomy used to classify learning tasks based on the level of thinking they demand. Instead of simply looking at what students are doing, DOK focuses on the depth of thought required to complete a task. It helps educators design and assess learning experiences that promote deeper understanding. The framework is divided into four levels, from simple fact recall to complex reasoning and strategic thinking. DOK encourages educators to go beyond memorization and engage students in higher-order thinking, such as analyzing, evaluating, and applying knowledge. "
+    },
+    {
+        "name": "design",
+        "type": "prompt-learning-approach",
+        "description": "Learning Approach based on Design Thinking Process.",
+        "prompt": "**Learning Approach based on Design Thinking Process** - This is a non-linear, iterative process that teachers use to understand students, challenge assumptions, redefine problems, and create innovative solutions to prototype and test. It is most useful to tackle ill-defined or unknown problems and involves the following five phases: \n\n- Empathize: this is the work you do to understand people within the context of your design challenge. It is your effort to understand the way students do things and why, their physical and emotional needs, how they think about the world, and what is meaningful to them. In an educational context, this might involve students researching and understanding the challenges faced by their peers, teachers, or community members.\n\n- Define: this is all about bringing clarity and focus to the design space. It is your chance, and responsibility, as a design thinker and course designer, to define the challenge you are taking on. Since you are an expert on this topic, this stage is about making sense of the widespread information you have gathered. The goal here is to craft a meaningful and actionable problem statement.\n\n- Ideate: this is the mode of the design process in which you concentrate on idea generation. In this stage, students brainstorm a wide range of potential solutions to the defined problem. They are encouraged to think creatively and outside the box, generating as many ideas as possible without judgment.\n\n- Prototype: this mode is the iterative generation of artifacts intended to answer questions that get you closer to your final solution. In the early stages of a project, that question may be broad but in later stages, both your prototype and question may get a little more refined.\n\n- Test: In this mode you solicit feedback about the prototypes you have created and have another opportunity to gain empathy for the students that you are designing for. This is the chance to refine your solutions and make them better. The prototypes are tested with users, and feedback is gathered to identify areas for improvement. This iterative process of testing and refining is crucial to the success of the design thinking approach."
+    },
+    {
+        "name": "project",
+        "type": "prompt-learning-approach",
+        "description": "Project-based Learning (PBL) Approach.",
+        "prompt": "**Project-based Learning (PBL) Approach** - This is an educational approach where students actively design and build hands-on solutions to a specific problem, often working in small teams. Its primary goal is to develop students' creativity, collaborative skills, and ability to navigate complex challenges.\n\nThe process typically follows four main phases:\n\nDefining the Problem: Students begin by asking questions to frame the problem and understand its context, including who will benefit from a solution.\n\nGenerating Ideas: Through brainstorming, students generate a large quantity of potential solutions without initial judgment, encouraging creative and focused thinking.\n\nPrototyping Solutions: Students create simple, tangible models of their ideas (e.g., mock-ups, storyboards) to quickly visualize and explore potential solutions, uncover assumptions, and identify unforeseen challenges.\n\nTesting: Prototypes are tested in a realistic setting to see how well they work. This phase provides critical feedback, prompting reflection and refinement of the solution.\n\nPBL is enhanced when it is interdisciplinary, uses technology, and addresses real-world problems. The projects can vary in scope, from multi-week endeavors to brief in-class activities."
+    },
+    {
+        "name": "competency",
+        "type": "prompt-learning-approach",
+        "description": "Competency-based Learning (CBL) Approach.",
+        "prompt": "**Competency-based Learning (CBL) Approach** - This is an educational model where student progression is based on demonstrating mastery of specific skills and knowledge (competencies) rather than on time spent in a classroom. This flexible, learner-centric approach allows students to advance at their own pace.\n\nKey benefits of CBL include:\n\nFlexibility: It accommodates diverse learning needs and styles.\n\nReal-World Preparation: It focuses on practical, often industry-aligned skills.\n\nEmpowerment: It gives students ownership of their education, fostering responsibility and motivation.\n\nEngagement: Mastery of skills provides a sense of accomplishment, keeping students involved.\n\nThe implementation of a CBL curriculum follows a structured process:\n\nIdentify Competencies: Determine the general skills and knowledge required.\n\nOrganize and Define: Break down broad competencies into specific, measurable components.\n\nEstablish Criteria: Create rubrics to measure different levels of performance for each competency.\n\nCreate Learning Experiences: Design varied activities and assessments that allow students to demonstrate their mastery.\n\nAssess Competency: Use multiple methods to verify that students have acquired the desired skills.\n\nEvaluate and Refine: Continuously evaluate the curriculum's effectiveness and make improvements.\n"
+    },
+    {
+        "name": "21century",
+        "type": "prompt-learning-approach",
+        "description": "21st Century Learning Approach.",
+        "prompt": "**21st Century Learning Approach** - This is designed to equip students with the skills, knowledge, and mindsets needed to thrive in a complex and digitally interconnected world. While still valuing the Mastery of Core Content, this paradigm emphasizes a holistic set of competencies, most notably:\n\nThe “4 Cs”: Critical Thinking, Communication, Collaboration, and Creativity.\n\nDigital and Information Literacy: The ability to effectively and ethically find, evaluate, and create information using technology.\n\nLife, Career, and Global Skills: Including adaptability, leadership, cross-cultural understanding, and civic engagement.\n\nThe approach favors student-centered, inquiry-based methods where learners actively investigate questions and apply their knowledge. The overall goal is to cultivate adaptable, lifelong learners who can solve real-world problems."
+    },
+    {
+        "name": "interdisciplinary",
+        "type": "prompt-learning-approach",
+        "description": "Interdisciplinary Learning Approach.",
+        "prompt": "**Interdisciplinary Learning Approach** - This integrates knowledge, tools, and perspectives from multiple disciplines to understand and solve complex problems, moving beyond traditional subject boundaries.\n\nThe process typically involves four phases:\n\nDisciplinary Grounding: Students first build a foundational knowledge of each relevant discipline, understanding its core concepts, methods, and ways of constructing knowledge.\n\nPerspective Taking: Learners analyze the problem from the viewpoint of each individual discipline, comparing their different approaches and becoming aware of their own assumptions and biases.\n\nFinding Common Ground: In this creative stage, students identify shared concepts between disciplines, resolve conflicts, and establish a common vocabulary to create a shared basis for understanding the problem.\n\nIntegrating Perspectives: Finally, students generate a new, holistic understanding or solution (e.g., a new model, theory, or metaphor) that would have been impossible to create from a single disciplinary viewpoint."
+    },
+    {
+        "name": "synchronous",
+        "type": "prompt-mode-of-delivery",
+        "description": "Synchronous e-learning is a real-time.",
+        "prompt": "Synchronous e-learning is a real-time, instructor-led virtual learning experience that mimics a traditional classroom. It uses platforms with features such as live polls, breakout rooms, screen sharing, and collaborative whiteboards help boost engagement, clarify misunderstandings, and build a sense of community among participants."
+    },
+    {
+        "name": "asynchronous",
+        "type": "prompt-mode-of-delivery",
+        "description": "Asynchronous e-learning is a self-paced.",
+        "prompt": "Asynchronous e-learning allows students to learn independently, at their own pace and time, without live interaction with instructors or classmates. It typically uses Learning Management Systems (LMS) to deliver content such as simulations, readings, discussion boards, and self-assessments. This method offers flexibility and caters to various learning styles and schedules, but it demands effective time management skills from students."
+    },
+    {
+        "name": "face_to_face",
+        "type": "prompt-mode-of-delivery",
+        "description": "Face-to-face learning is a traditional instruction method.",
+        "prompt": "Face-to-face learning is a traditional instruction method where teachers and students meet in person, usually in a classroom.It allows for instant feedback, meaningful discussions, and clarification of misunderstandings. The physical presence of everyone enables non-verbal communication, hands-on activities, direct peer collaboration, group work, peer feedback, and experiential learning, all of which create an ideal learning environment."
+    },
+    {
+        "name": "inquiry",
+        "type": "template-outline",
+        "description": "Inquiry-based learning is a student-centered approach.",
+        "prompt": "###Module Details\n**I. Engage\n**II. Explore\n**III. Explain\n-Exercise\n**IV. Elaborate\n**V. Evaluate\n-A. End-of-Module Assessment\n-B. Worksheet\n###References\n**Citations\n**Suggested Readings and Instructional Videos\n**Glossary"
+    },
+    {
+        "name": "addie",
+        "type": "template-outline",
+        "description": "ADDIE is a systematic instructional design framework.",
+        "prompt": "###Module Details\n**Content\n**Springboard\n**Discussion\n**Exercise\n\n###References\n**Citations\n**Suggested Readings and Instructional Videos\n**Glossary"
+    },
+    {
+        "name": "modular",
+        "type": "template-outline",
+        "description": "Modular learning is an instructional design approach.",
+        "prompt": "1. Introduction and Key Takeaways\n2. Content of the module\n3. Any exercises or activities for the students\n4. Suggested readings or resources."
+    },
+    {
+        "name": "bloom-easy",
+        "type": "question_guidelines",
+        "description": "Constructivist learning is a student-centered approach.",
+        "prompt": "Questions should focus on remembering and recalling basic information. The questions should start with Who, What, When or Where"
+    },
+    {
+        "name": "bloom-medium",
+        "type": "question_guidelines",
+        "description": "Experiential learning is a hands-on, active learning approach.",
+        "prompt": "Questions that start with Why or How and can be of one of the following type:\n- which focus on ideas or concepts\n- which makes one apply the information in another situation\n- which makes one analyze and draw connection among ideas"
+    },
+    {
+        "name": "bloom-hard",
+        "type": "question_guidelines",
+        "description": "Experiential learning is a hands-on, active learning approach.",
+        "prompt": "Questions that start with Why or How and can be of one of the following type:\n- which makes one apply the information in another situation\n- which makes one analyze and draw connection among ideas\n- which makes one justify and stand or decision\n- which produce a new or original work"
+    },
+    {
+        "name": "bloom-mixed",
+        "type": "question_guidelines",
+        "description": "Experiential learning is a hands-on, active learning approach.",
+        "prompt": "Some questions could be focussing on remembering and recalling basic information, Such questions should start with Who, What, When or Where\n Or other questions that start with Why or How and can be of one of the following type: \n- which makes one apply the information in another situation \n- which makes one analyze and draw connection among ideas\n- which makes one justify and stand or decision \n- which produce a new or original work"
+    },
+    {
+        "name": "solo-easy",
+        "type": "question_guidelines",
+        "description": "Constructivist learning is a student-centered approach.",
+        "prompt": "Questions should focus on identifying one aspect of knowledge about the topic. The questions should start with Who, What, When or Where"
+    },
+    {
+        "name": "solo-medium",
+        "type": "question_guidelines",
+        "description": "Experiential learning is a hands-on, active learning approach.",
+        "prompt": "Questions that start with Why or How and can be of one of the following type: \n- which focus on ideas or concepts \n- which makes one connect different parts of knowledge into one coherent and logical whole \n- which makes one exhibit multiple pieces of knowledge about the topic "
+    },
+    {
+        "name": "solo-hard",
+        "type": "question_guidelines",
+        "description": "Experiential learning is a hands-on, active learning approach.",
+        "prompt": "Questions that start with Why or How and can be of one of the following type: \n- which focus on ideas or concepts \n- which makes one connect different parts of knowledge into one coherent and logical whole \n- which makes one exhibit multiple pieces of knowledge about the topic \n- which exhibit the ability to apply their coherent knowledge to new, abstract scenarions \n- which makes one extrapolate and hypothesizebeyond the given context"
+    },
+    {
+        "name": "solo-mixed",
+        "type": "question_guidelines",
+        "description": "Experiential learning is a hands-on, active learning approach.",
+        "prompt": "Some questions could be focussing on remembering and recalling basic information, Such questions should start with Who, What, When or Where \nOr other questions that start with Why or How and can be of one of the following type: \n- which focus on ideas or concepts \n- which makes one connect different parts of knowledge into one coherent and logical whole \n- which makes one exhibit multiple pieces of knowledge about the topic \n- which exhibit the ability to apply their coherent knowledge to new, abstract scenarions \n- which makes one extrapolate and hypothesizebeyond the given context"
+    },
+    {
+        "name": "webb-easy",
+        "type": "question_guidelines",
+        "description": "Constructivist learning is a student-centered approach.",
+        "prompt": "Questions should require learners to simply recall information from memory. This may involve basic knowledge such as terms, definitions, or historical facts. Questions start with Who, What, When or Where"
+    },
+    {
+        "name": "webb-medium",
+        "type": "question_guidelines",
+        "description": "Experiential learning is a hands-on, active learning approach.",
+        "prompt": "Questions that start with Why or How and can be of one of the following type: \n- which demonstrate understanding of a concept or skill \n- which is about details of a concept, data interpretation or support a claim \n- ones which summarize a key idea \n- application of knowledge and understanding in a different context \n- analyze primary source to make an argument \n- develop research questions \n- which integrates multiple disciplines "
+    },
+    {
+        "name": "webb-hard",
+        "type": "question_guidelines",
+        "description": "Experiential learning is a hands-on, active learning approach.",
+        "prompt": "Questions that start with Why or How and can be of one of the following type: \n- application of knowledge and understanding in a different context \n- analyze primary source to make an argument \n- engage in critical thinking \n- that synthesize information\n- ones that evaluate arguments \n- developing original ideas or solutions\n- that evaluate the validity of an argument"
+    },
+    {
+        "name": "webb-mixed",
+        "type": "question_guidelines",
+        "description": "Experiential learning is a hands-on, active learning approach.",
+        "prompt": "Some questions could be focussing on remembering and recalling basic information, Such questions should start with Who, What, When or Where \nOr other questions that start with Why or How and can be of one of the following type: \n- that require learners to simply recall information from memory \n- which demonstrate understanding of a concept or skill \n- which is about details of a concept, data interpretation or support a claim \n- ones which summarize a key idea \n- application of knowledge and understanding in a different context \n- analyze primary source to make an argument \n- engage in critical thinking \n- that synthesize information \n- ones that evaluate arguments \n- developing original ideas or solutions \n- that evaluate the validity of an argument \n- which integrates multiple disciplines "
+    }
+]
